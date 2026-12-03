@@ -63,7 +63,7 @@ Ai-Intelligent-attendance-main/
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/Adarsh36029/Ai-Intelligent-attendance.git](https://github.com/Adarsh36029/Ai-Intelligent-attendance.git)
+git clone https://github.com/Adarsh36029/Ai-Intelligent-attendance.git
 cd Ai-Intelligent-attendance
 ```
 
